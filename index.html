@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Problemas de Lógica</h1>
+    <button id="btn-acumulador">Acumulador</button>
+    <button id="btn-intervalo">Está en un intervalo</button>
+
+    <script>
+        document.getElementById("btn-acumulador").addEventListener("click", acumulaNumeros);
+        document.getElementById("btn-intervalo").addEventListener("click", validaRango);
+
+        function acumulaNumeros(){
+            let acumulacion = 0;
+            let numero = prompt("Dime un número que lo sume");
+
+            while (numero != 0) {
+                acumulacion += Number(numero);
+                numero = prompt("Dime un numero que lo sume");
+            }
+
+            alert("El acumulado es " + acumulacion);
+        }
+
+        function validaRango(){
+            let num = Number(prompt("Dime un número"));
+
+            if (num >= 10 && num <= 20){
+                alert("Está entre 10 y 20");
+            } else {
+                alert("No está entre 10 y 20");
+            }
+        }
+    </script>
+</body>
+</html>
